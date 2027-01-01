@@ -34,7 +34,7 @@ no-std = [
 ]
 
 [dependencies]
-cobs = { version = "0.3.0", default-features = false }
+cobs = { version = "0.5.1", default-features = false }
 crc = "3.4.0"
 defmt = { version = "1.0.1", optional = true }
 embassy-time = { version = "0.5.0", optional = true }
